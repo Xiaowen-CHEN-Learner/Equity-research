@@ -1,76 +1,35 @@
-# Equity Research Portfolio
+# Equity research
 
-Independent investment research, industry notes, and reflections informed by experience in accounting, audit, and financial planning and analysis.
+I’m Xavier Chen, an MS Finance student at Fordham. I worked in accounting, audit and FP&A before coming to New York. When I research a company, I start with how it makes money and what its financial statements can tell me about the price investors are paying.
 
-**Author:** Xavier Chen · MS Finance, Fordham University  
-**Format:** Written research and presentation materials, rather than a software application.
+For an overview, start with my [February 27, 2026 research collection](Xavier%20-%20Equity%20research%20as%20of%2020260227.pdf). For a single market, read the [September 2026 presentation on investing in China](Guide%20to%20Investing%20in%20China%20-%20Sep%202026.pdf).
 
-## Project description
+## Research notes
 
-This repository collects my work on companies, industries, and investment frameworks. My focus is connecting financial statements and business economics with valuation, risk, and the questions that deserve further research.
+| Subject | What you’ll find |
+| --- | --- |
+| [Quantamental investing](Quantamental/) | A note on how to move from a single stock’s performance to its underlying factor exposures. |
+| [Testing, inspection and certification](TIC%20industry/) | A 2026 industry outlook covering firms including UL Solutions, SGS, Bureau Veritas and Intertek. |
+| [Technology](Tech/) | A note on the future of software companies. The research references folder also contains third-party reading. |
+| [AI and work](Reflections/) | Two essays on career choices and on how management explains job cuts. |
 
-The materials are dated research snapshots. Their presence here does not imply that a view is current, that every document has been independently verified, or that third-party reference material was authored by me.
+Each document gives the view at the time it was written. For the related Python notebooks, see [Quantamental Investing Research](https://github.com/Xiaowen-CHEN-Learner/Quantitative-investing_Quantamental-approach).
 
-## Research library
+## Reading and citing the work
 
-| Area | Existing material | Start here |
-| --- | --- | --- |
-| Research overview | An equity research compilation dated February 27, 2026 | [PDF compilation](Xavier%20-%20Equity%20research%20as%20of%2020260227.pdf) |
-| China markets | A presentation titled *Guide to Investing in China — September 2026* | [Presentation](Guide%20to%20Investing%20in%20China%20-%20Sep%202026.pdf) |
-| Quantamental investing | A note on moving from single-stock performance to factor exposure | [Folder](Quantamental/) |
-| Testing, inspection, and certification | A forward-looking industry note | [TIC industry folder](TIC%20industry/) |
-| Technology | A note on software companies and a separate research-reference folder | [Technology folder](Tech/) |
-| Reflections | Essays on AI and work | [Reflections folder](Reflections/) |
-
-Dates and subjects above follow the filenames. Use the individual document for its argument, sources, assumptions, and authorship details. Reference documents are separate from original research contributions.
-
-## Suggested reading order
-
-Start with the equity research compilation, then select the industry or thematic note most relevant to your interests. For the related coding work, visit [Quantamental Investing Research](https://github.com/Xiaowen-CHEN-Learner/Quantitative-investing_Quantamental-approach).
-
-## Tech stack and formats
-
-The repository currently contains PDF presentations/reports, Word documents, and Markdown navigation. No application, package installation, or automated valuation pipeline is included.
-
-## Installation
-
-No installation is required to read the Markdown or preview supported files on GitHub. To keep a local copy:
+The reports are PDFs and Word files. You can preview supported files on GitHub, open them in a PDF reader or document editor, or keep a local copy.
 
 ```bash
 git clone https://github.com/Xiaowen-CHEN-Learner/Equity-research.git
 cd Equity-research
 ```
 
-Use a PDF reader or a compatible document editor for the relevant files.
+Check the report date, sources and assumptions behind each estimate. Cite the specific document, its author or contributors, and its date. Third-party readings carry their authors’ names. The collection has no project-wide license, and reuse permissions vary by document.
 
-## Usage
+I’d like to give future notes a short abstract with the research question, findings, sources and contributors. For valuations, I also want to spell out the catalysts, risks and evidence that would change my view. Reproducible model examples depend on having data I can share.
 
-Read each document in its historical context and check its as-of date before applying its conclusions. When reviewing an investment argument, distinguish source observations, modelling assumptions, valuation estimates, and the author's interpretation.
-
-For reuse or citation, identify the specific document, its author or contributors, and its date. Do not treat this collection as a live recommendation service.
-
-## Documentation roadmap
-
-- Add concise Markdown abstracts so key questions and findings can be reviewed without downloading a document.
-- Record the research date, sources, authorship, and individual contribution for each project.
-- Standardize future notes around the question, business economics, financial analysis, valuation, catalysts, risks, and evidence that would change the thesis.
-- Separate original work from third-party references and verify permissions before redistribution.
-- Add permitted, reproducible model examples where appropriate.
-
-These are planned improvements, not a claim that every existing report already follows this structure.
-
-## Feedback and collaboration
-
-Research critiques and suggestions are welcome through GitHub issues. Refer to the relevant document and page, explain the issue, and provide a source where possible. Do not upload confidential employer information or restricted research.
-
-## Author and contact
+If you spot an error, open an issue with the document, page and a source for the correction. Please keep employer information and restricted research private.
 
 [Xavier Chen on LinkedIn](https://www.linkedin.com/in/xiaowen-chen/) · [GitHub portfolio](https://github.com/Xiaowen-CHEN-Learner)
 
-## Rights and limitations
-
-No project-wide license has been added. Authorship and reuse permissions must be assessed at the document level; third-party references retain their applicable rights.
-
----
-
-Personal educational research. Not investment advice or a representation of the views of any employer or university.
+I publish these notes for education. Check individual findings against their sources. The views are personal and do not represent an employer or university. This material is not investment advice.
